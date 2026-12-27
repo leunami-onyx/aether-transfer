@@ -1,0 +1,9 @@
+target/
+build/
+.gradle/
+*.jks
+*.keystore
+*.properties
+!gradle.properties
+!gradle/wrapper/gradle-wrapper.properties
+local.properties
